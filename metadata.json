@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Interactive Gravity Calculator",
+  "description": "Interstellar Gravity and Jump Calculator. Compute your weight and jump height on different celestial bodies in the solar system and beyond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
